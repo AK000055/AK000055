@@ -13,6 +13,10 @@
 </p>
 
 <p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,python,html,css,mysql,react,nodejs,express,fastapi&perline=12" width="100%" alt="Languages and tools: C, C++, Java, JavaScript, Python, HTML5, CSS3, MySQL, React, Node.js, Express.js, FastAPI">
+</p>
+
+<p align="center">
   <img src="assets/header-work.svg" width="100%" alt="Featured work">
 </p>
 
