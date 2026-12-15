@@ -1,0 +1,67 @@
+{
+  "username": "AK000055",
+  "name": "Shahid Ali Khan",
+  "accent": "#d7ff3c",
+  "roles": [
+    "building production web apps",
+    "exploring AI agents",
+    "learning backend architecture"
+  ],
+  "chips": [
+    "C",
+    "Python",
+    "React",
+    "Node.js"
+  ],
+  "headlines": [
+    "I build production web apps and explore AI agents.",
+    "Comfortable across the stack, from C and Python to React and Node.js.",
+    "Currently deepening backend architecture and distributed systems."
+  ],
+  "about": "I build production web apps and explore AI agents. I'm comfortable across the stack, from C and Python to React and Node.js, and I'm currently deepening my knowledge of backend architecture and distributed systems.",
+  "now": "deepening backend architecture and distributed systems.",
+  "links": [
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "AK000055",
+      "url": "https://github.com/AK000055"
+    },
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "shahid-khan-410862238",
+      "url": "https://linkedin.com/in/shahid-khan-410862238"
+    },
+    {
+      "kind": "website",
+      "label": "Email",
+      "handle": "shahidkhan25001@gmail.com",
+      "url": "mailto:shahidkhan25001@gmail.com"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "E-KYC-and-Client-On-Boarding-System",
+      "description": "Full-stack digital Demat and trading account onboarding with a 12-step eKYC wizard, live support chat and admin back-office. Built with JavaScript, HTML5, CSS3 and MySQL.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "NEMO",
+      "description": "Autonomous AI desktop assistant with governed computer use, multi-agent reasoning and human-in-the-loop security.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    }
+  ],
+  "tools": [
+    "js",
+    "html",
+    "css",
+    "nodejs",
+    "express",
+    "mysql",
+    "redis"
+  ]
+}
